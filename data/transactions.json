@@ -1,0 +1,52 @@
+[
+    {
+        "id": "b6507ea61391dd8e",
+        "userId": "431548da59a91d96",
+        "ebookId": "bk-001",
+        "borrowedAt": "2026-11-13T07:39:32+00:00",
+        "dueAt": "2026-11-20T07:39:32+00:00",
+        "returnedAt": null,
+        "ebookTitle": "",
+        "ebookAuthor": ""
+    },
+    {
+        "id": "b0f70759efe3e579",
+        "userId": "431548da59a91d96",
+        "ebookId": "bk-002",
+        "borrowedAt": "2026-11-13T07:39:45+00:00",
+        "dueAt": "2026-11-20T07:39:45+00:00",
+        "returnedAt": null,
+        "ebookTitle": "",
+        "ebookAuthor": ""
+    },
+    {
+        "id": "7b3d241d3e74b78d",
+        "userId": "431548da59a91d96",
+        "ebookId": "bk-003",
+        "borrowedAt": "2026-11-13T07:39:49+00:00",
+        "dueAt": "2026-11-27T07:39:49+00:00",
+        "returnedAt": "2026-11-13T07:41:40+00:00",
+        "ebookTitle": "",
+        "ebookAuthor": ""
+    },
+    {
+        "id": "0e2f4275892e3059",
+        "userId": "431548da59a91d96",
+        "ebookId": "0518c822c979",
+        "borrowedAt": "2026-11-13T08:13:17+00:00",
+        "dueAt": "2026-11-27T08:13:17+00:00",
+        "returnedAt": "2026-11-13T08:13:33+00:00",
+        "ebookTitle": "",
+        "ebookAuthor": ""
+    },
+    {
+        "id": "f1ba1288db0714d7",
+        "userId": "2c509ca48a6873cd",
+        "ebookId": "0518c822c979",
+        "borrowedAt": "2026-11-13T09:04:37+00:00",
+        "dueAt": "2026-11-27T09:04:37+00:00",
+        "returnedAt": "2026-11-13T09:04:48+00:00",
+        "ebookTitle": "3726 MDPL",
+        "ebookAuthor": "Naila"
+    }
+]

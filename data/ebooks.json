@@ -1,0 +1,42 @@
+[
+    {
+        "id": "bk-001",
+        "title": "Filosofi Teras",
+        "author": "Henry Manampiring",
+        "description": "Pengantar praktis filsafat Stoisisme untuk menghadapi kehidupan modern dengan lebih tenang.",
+        "category": "Pengembangan Diri",
+        "cover": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=700&q=80",
+        "available": false,
+        "type": "regular"
+    },
+    {
+        "id": "bk-002",
+        "title": "Laut Bercerita",
+        "author": "Leila S. Chudori",
+        "description": "Kisah tentang kehilangan, persahabatan, keluarga, dan perjuangan mencari keadilan.",
+        "category": "Fiksi",
+        "cover": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=80",
+        "available": false,
+        "type": "regular"
+    },
+    {
+        "id": "bk-003",
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "description": "Panduan membangun kebiasaan baik dan meninggalkan kebiasaan buruk melalui perubahan kecil.",
+        "category": "Produktivitas",
+        "cover": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=700&q=80",
+        "available": true,
+        "type": "premium"
+    },
+    {
+        "id": "0518c822c979",
+        "title": "3726 MDPL",
+        "author": "Naila",
+        "description": "gatau",
+        "category": "Romace",
+        "cover": "uploads/f80066754e8461e35e8de3a488efcb7a.jpg",
+        "available": true,
+        "type": "premium"
+    }
+]

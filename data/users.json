@@ -1,0 +1,23 @@
+[
+    {
+        "id": "b2e13bd424b10c23",
+        "name": "Admin Ruang Baca",
+        "email": "admin@ruangbaca.test",
+        "password": "$2y$10$h/oo7IZeSc7MQuDCz4jyJ.tVHgc1Qr.YFYEY.L8zepB68HuQVuFt.",
+        "role": "admin"
+    },
+    {
+        "id": "431548da59a91d96",
+        "name": "DHJMN",
+        "email": "dhjmn17@gmail.com",
+        "password": "$2y$10$rDKLWol2ld8l8CIOCoG1/O1nypcSmF/6xlmGTDtXrlCfBpwkTyR96",
+        "role": "member"
+    },
+    {
+        "id": "2c509ca48a6873cd",
+        "name": "dian octavian",
+        "email": "octaviandian17@gmail.com",
+        "password": "$2y$10$7RbeGtGxK7apXzV2UJ98XeTts1jbVAoxOR8k.NmMjb6UmhKauRzBu",
+        "role": "member"
+    }
+]
